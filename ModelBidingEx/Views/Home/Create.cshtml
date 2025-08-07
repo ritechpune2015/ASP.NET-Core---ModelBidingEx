@@ -1,0 +1,46 @@
+﻿@model ModelBidingEx.Models.Emp
+<!DOCTYPE html>
+    <html>
+    <head>
+        <title></title>
+    </head>
+    <body>
+        <h2> New Emp </h2>
+        <form action="/Home/Create" method="post">
+            <div>
+                <label> Emp Name </label>
+                <div>
+                    <input type="text" name="EmpName" />
+                </div>
+            </div>
+        <div>
+            <label> Email ID </label>
+            <div>
+                <input type="text" name="EmailID" />
+            </div>
+        </div>
+        <div>
+            <label> Mobile No </label>
+            <div>
+                <input type="text" name="MobileNo" />
+            </div>
+        </div>
+        <div>
+            <label> Dept Name </label>
+            <div>
+                <input type="text" name="DeptName" />
+            </div>
+        </div>
+        <div>
+            <label> Salary </label>
+            <div>
+                <input type="text" name="Salary" />
+            </div>
+        </div>
+        <div>
+            <input type="submit" value="Save" />
+        </div>
+        </form>
+    
+    </body>
+    </html>

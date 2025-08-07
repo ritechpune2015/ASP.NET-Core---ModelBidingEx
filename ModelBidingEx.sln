@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36212.18 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ModelBidingEx", "ModelBidingEx\ModelBidingEx.csproj", "{0A511B0D-EB17-4A28-8FF6-63B936570FCE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0A511B0D-EB17-4A28-8FF6-63B936570FCE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0A511B0D-EB17-4A28-8FF6-63B936570FCE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0A511B0D-EB17-4A28-8FF6-63B936570FCE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0A511B0D-EB17-4A28-8FF6-63B936570FCE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {37797835-5913-4A51-9B5F-9375DBEFA237}
+	EndGlobalSection
+EndGlobal
